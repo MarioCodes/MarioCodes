@@ -8,7 +8,7 @@
 ## What I'm working on
 <p><a href="https://github.com/MarioCodes/dotnet-starter-templates">dotnet-azure-ai-starter-kit</a> - .NET + Azure + AI starter projects. For one do dotnet run and start building</p>
 <p><a href="https://github.com/MarioCodes/csharp-design-patterns-with-diagrams">csharp-design-patterns-with-diagrams</a> - 16 GoF design patterns implemented in c# with Excalidraw diagrams and examples</p>
-<p>python-ai-starter-kit - Python + AI starter projects ready to go with Poetry</p>
+<p><a href="https://github.com/MarioCodes/python-ai-lab">python-ai-lab</a> - Python + AI starter projects ready to learn, with Poetry</p>
 
 ---
 
